@@ -1,26 +1,70 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* ----------------------------------------------------------------------------
+   Theme tokens. Both design variants share this file but use different font +
+   color utilities. Fonts are injected by next/font in layout.tsx as CSS
+   variables; here we expose them as Tailwind font-* utilities.
+
+   NOTE: non-inline @theme so utilities emit `var(--color-warm-*)` /
+   `var(--font-*)`. The Warm variant overrides these variables at runtime
+   (see app/warm/page.tsx + lib/warmThemes.ts) to live-switch palette + fonts.
+---------------------------------------------------------------------------- */
+@theme {
+  /* Bold & Colorful variant */
+  --font-display: var(--font-grotesk);
+  --font-sans: var(--font-inter);
+  /* Warm & Approachable variant */
+  --font-serif: var(--font-fraunces);
+  --font-rounded: var(--font-dmsans);
+
+  --color-warm-bg: #faf4ec;
+  --color-warm-ink: #2c2420;
+  --color-warm-clay: #c1654a;
+  --color-warm-sand: #e9dccb;
+  --color-warm-moss: #6b7a5a;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+/* Respect users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Animated gradient used by the Bold variant hero */
+@keyframes drift {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.animate-drift {
+  background-size: 200% 200%;
+  animation: drift 14s ease infinite;
+}
+
+/* Marquee for the skills strip */
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 30s linear infinite;
 }

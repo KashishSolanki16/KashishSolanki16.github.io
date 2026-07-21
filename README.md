@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Kashish Solanki — Portfolio
 
-## Getting Started
+A personal portfolio with **two switchable design variants** to compare:
 
-First, run the development server:
+- **Bold & Colorful** → http://localhost:3000/bold
+- **Warm & Approachable** → http://localhost:3000/warm
+
+The floating **Preview** pill (bottom of the screen) flips between them. `/` redirects to `/bold`.
+
+On the **Warm** variant, the **🎨 Customize** button (bottom-left) lets you flip through **5 colour palettes** (Clay, Olive, Berry, Teal, Dusk) and **3 font pairings** (Fraunces·DM Sans, Lora·Nunito, Playfair·Karla) live. Tell me your favourite combo and I'll bake it in as the default (edit the `useState` defaults in `app/warm/page.tsx`; presets live in `lib/warmThemes.ts`).
+
+## Run locally
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run dev      # http://localhost:3000
+npm run build    # production build / type-check
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Edit your content (one place)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Everything — bio, experience, metrics, education, hobbies, links — lives in **`lib/content.ts`**. Edit it once and both variants update.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Before publishing — TODOs in `lib/content.ts`
+- **Metrics:** every number marked `// TODO` is a placeholder. Replace confidential figures with public-safe values (or delete them).
+- **Work articles / coverage:** the cards under each job have `href: "#"` dummies — drop in your real links + titles.
+- **Social links:** the `socials` array has a dummy "Featured ↗" entry; swap/add your real ones.
+- **Hobbies:** the `hobbies` array is placeholder copy — make it yours. Each hobby has an `image: ""` slot: drop a photo in `/public` (e.g. `/hobbies/travel.jpg`) and set the path to fill the "Add a photo" placeholder.
+- **Internships:** `internshipsLine` in `content.ts` is the one-liner at the end of Experience — send me the internship names/roles to flesh it out.
+- **Photo:** replace `public/headshot-placeholder.svg` and point `profile.headshot` at it.
+- **Résumé:** replace `public/resume-placeholder.pdf` with your public-safe PDF.
 
-## Learn More
+## Structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+app/
+  page.tsx          # redirects to /bold
+  bold/page.tsx     # Bold & Colorful variant
+  warm/page.tsx     # Warm & Approachable variant
+  layout.tsx        # fonts + metadata
+components/
+  shared/SiteNav.tsx   # responsive nav (themed per variant)
+  shared/Reveal.tsx    # scroll-in animation wrapper
+  VariantSwitcher.tsx  # the Preview pill (remove once you pick one)
+lib/content.ts      # ← all your content
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Picking a variant & deploying (later)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Once you choose one, we delete the other variant + the switcher, move it to `/`, then deploy to Vercel and point a custom domain at it.

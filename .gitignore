@@ -24,6 +24,11 @@
 .DS_Store
 *.pem
 
+# Staged assets — sourced but not yet used on the site. Kept out of the repo so
+# the deploy stays small; move a file into /public when a section starts using it.
+# NOTE: not backed up by git — keep copies elsewhere if they matter.
+/_assets/
+
 # debug
 npm-debug.log*
 yarn-debug.log*
