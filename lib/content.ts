@@ -126,7 +126,7 @@ export const experiences: Experience[] = [
   {
     company: "Apple",
     role: "Alliance & Partnerships Associate",
-    context: "Apple Media Services India · Apple Music & Apple TV",
+    context: "Apple Media Services India",
     location: "Mumbai, IN",
     period: "Sep 2023 – Apr 2026",
     logo: "/logos/apple.svg",
