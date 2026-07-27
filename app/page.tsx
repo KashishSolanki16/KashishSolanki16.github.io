@@ -484,7 +484,7 @@ export default function Home() {
                 Want to try one yourself?
               </h3>
               <p className="mx-auto mb-8 mt-2 max-w-lg text-center text-sm text-warm-ink/60">
-                A few things I&apos;d recommend to get started.
+                A few things I&apos;m into right now, in case you want in too.
               </p>
             </Reveal>
             <div className="grid gap-4 sm:grid-cols-3">
