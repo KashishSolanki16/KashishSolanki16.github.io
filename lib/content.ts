@@ -62,6 +62,11 @@ export type Hobby = {
   // Path to a photo in /public (e.g. "/hobbies/travel.jpg"). Leave "" to show
   // the styled "add a photo" placeholder slot.
   image: string;
+  // Optional little stat pill (e.g. a LEGO tally). Omit to hide it.
+  stat?: string;
+  // How the photo fills its slot. "cover" (default) crops to fill; "contain"
+  // zooms out to show the whole image (letterboxed on the sand background).
+  fit?: "cover" | "contain";
 };
 
 /* -------------------------------------------------------------------------- */
@@ -79,7 +84,7 @@ export const profile = {
   email: "kashish.solanki06@gmail.com", // editable
   linkedin: "https://linkedin.com/in/kashishsolanki16",
   linkedinHandle: "in/kashishsolanki16",
-  headshot: "/headshot-v3.jpeg",
+  headshot: "/headshotoption2.jpeg",
   // Intro copy lives in `aboutParagraphs` below, so it can carry inline
   // emphasis (a pull-quote and a highlighted word).
 };
@@ -331,36 +336,37 @@ export const skills: string[] = [
 /*    for now. Flip this to `true` to take it live — the nav link comes back    */
 /*    automatically. Nothing below has been removed.                           */
 /* -------------------------------------------------------------------------- */
-export const showBeyondWork = false;
+export const showBeyondWork = true;
 
 export const hobbies: Hobby[] = [
   {
     emoji: "🎹",
     title: "Music",
     blurb:
-      "Piano to unwind at home and a ukulele for the road. Eighty-eight keys or four strings, zero pressure either way.",
-    image: "", // e.g. "/hobbies/music.jpg"
+      "Piano at home, ukulele on the road. Self-taught, one song at a time.",
+    image: "/hobbies/music.jpg",
   },
   {
     emoji: "🧶",
-    title: "Making things by hand",
+    title: "Building & crafting",
     blurb:
       "LEGO builds and crochet projects. Turns out I just like assembling systems that click together, one piece at a time.",
-    image: "", // e.g. "/hobbies/making.jpg"
+    image: "/hobbies/making.jpg",
+    stat: "16 sets · 8,715 pieces",
   },
   {
     emoji: "💃",
-    title: "Physical activity",
+    title: "Movement & play",
     blurb:
       "Dancing, table tennis, and mixing up my workouts. The quickest way I know to clear my head.",
-    image: "", // e.g. "/hobbies/activity.jpg"
+    image: "/hobbies/activity.jpg",
   },
   {
     emoji: "🪔",
     title: "Culture",
     blurb:
-      "Cooking on my own terms (cook once, eat twice) and getting lost in Indian mythology and the stories behind it.",
-    image: "", // e.g. "/hobbies/culture.jpg"
+      "Staying rooted in Indian culture and exploring the ones beyond it — usually through the food first!",
+    image: "/hobbies/culture.jpg",
   },
 ];
 
@@ -375,6 +381,9 @@ export type Recommendation = {
   blurb: string;
   linkLabel: string;
   href: string;
+  // Optional little tag pill above the title (e.g. a timely "NYC Restaurant
+  // Week" note). Omit to hide it.
+  badge?: string;
 };
 
 export const recommendations: Recommendation[] = [
@@ -382,25 +391,26 @@ export const recommendations: Recommendation[] = [
     emoji: "🧶",
     title: "New to crochet?",
     blurb:
-      "The beginner kit I'd start someone with: hooks, yarn, and a first project all in one box.",
+      "The beginner kit I'd recommend: hooks, yarn, and a first project in one box.",
     linkLabel: "See the kit",
-    href: "#", // ← replace with the real product link
+    href: "https://thewoobles.com/products/penguin-crochet-kit",
   },
   {
-    emoji: "🎹",
-    title: "Curious about piano?",
+    emoji: "🎧",
+    title: "What I'm currently listening to",
     blurb:
-      "Your recommendation goes here: the keyboard, app, or lesson series you'd point a beginner to.",
-    linkLabel: "Take a look",
-    href: "#",
+      "On repeat right now — brushing up on the set list before I catch Bruno Mars live soon.",
+    linkLabel: "Press play",
+    href: "https://music.apple.com/in/playlist/bruno-mars-the-romantic-tour-set-list/pl.06e90f4d367948eb884a988508038e1e",
   },
   {
-    emoji: "🪔",
-    title: "Into Indian mythology?",
+    emoji: "🍛",
+    badge: "NYC Restaurant Week",
+    title: "Eating out in the city?",
     blurb:
-      "The book or series you'd hand someone who wants to get lost in the stories.",
-    linkLabel: "Read it",
-    href: "#",
+      "My pick this Restaurant Week: Malvan, for its coastal Maharashtrian cooking.",
+    linkLabel: "See the menu",
+    href: "https://malvannyc.com",
   },
 ];
 
@@ -444,7 +454,8 @@ export const navItems: { id: SectionId; label: string }[] = [
     : []),
   // Only shown while the Beyond work section is live.
   ...(showBeyondWork
-    ? [{ id: "hobbies" as SectionId, label: "Beyond Work" }]
+    ? [{ id: "hobbies" as SectionId, label: "Off the Clock" }]
     : []),
-  { id: "contact", label: "Contact" },
+  // "Contact" isn't listed here — the "Get in touch" CTA button in SiteNav
+  // already links to the contact section, so a nav link would be redundant.
 ];
