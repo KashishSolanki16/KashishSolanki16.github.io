@@ -257,10 +257,10 @@ export const education: Education[] = [
 /*  Each item: title + optional meta, a vertical list of points, an optional   */
 /*  photo (drop in /public), and optional links.                               */
 /*                                                                             */
-/*  ⚑ This whole section is hidden for now. Flip to `true` to take it live —    */
-/*    the nav link comes back automatically. Nothing below has been removed.   */
+/*  ⚑ Flip to `false` to hide the whole section again — the nav link follows   */
+/*    automatically, and nothing below needs to be removed.                    */
 /* -------------------------------------------------------------------------- */
-export const showLeadership = false;
+export const showLeadership = true;
 
 export type Involvement = {
   title: string;
@@ -283,10 +283,11 @@ export const involvement: Involvement[] = [
       "Organized events that brought artists together to collaborate and create.",
     ],
     images: [
-      "/community/IMG_3493.jpg",
-      "/community/IMG_4844.jpg",
-      // 4:3 crop of the Apple Music wall screenshot.
-      "/community/group-apple-music.jpg",
+      "/community/Apple/music-wall-team.jpg",
+      "/community/Apple/music-wall-artist.jpg",
+      "/community/Apple/music-wall-group.jpg",
+      "/community/Apple/beats-event.jpg",
+      "/community/Apple/artist-evening.jpg",
     ],
     links: [],
   },
@@ -297,7 +298,13 @@ export const involvement: Involvement[] = [
       "Admissions interviewer for the Early Careers Master's programs.",
       "Operations & Marketing Lead, Entrepreneurship Club: workshops for 600+ students, +2K followers.",
     ],
-    images: [],
+    images: [
+      "/community/LBS/lbs-campus.jpg",
+      "/community/LBS/eclub-team.jpg",
+      "/community/LBS/launchpad-team-photo.jpg",
+      // Launchpad roster slide, letterboxed to 4:3 so no names get cropped out.
+      "/community/LBS/launchpad-slide.jpg",
+    ],
     links: [],
   },
   {
@@ -307,7 +314,15 @@ export const involvement: Involvement[] = [
       "Teach For India: 60+ hours on math content and grading finals for 80 students.",
       "Yashovani Group: audiobooks of study material for visually impaired students.",
     ],
-    images: [],
+    images: [
+      "/community/Volunteer/school-visit.jpg",
+      "/community/Volunteer/workshop-session.jpg",
+      "/community/Volunteer/mural-painting.jpg",
+      "/community/Volunteer/garden-project.jpg",
+      "/community/Volunteer/award-ceremony.jpg",
+      // Letterboxed against the white room — all five reach the frame edges.
+      "/community/Volunteer/soft-toys.jpg",
+    ],
     links: [],
   },
 ];

@@ -361,8 +361,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ------------------------ LEADERSHIP & COMMUNITY (hidden — content.ts) */}
-      {/* Flip `showLeadership` in lib/content.ts to true to take this live. */}
+      {/* ---------------------------------- LEADERSHIP & COMMUNITY */}
+      {/* Toggled by `showLeadership` in lib/content.ts. */}
       {showLeadership && (
       <section id="involvement" className="px-5 py-16 sm:px-6">
         <div className="mx-auto max-w-5xl">
