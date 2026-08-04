@@ -419,13 +419,13 @@ export const recommendations: Recommendation[] = [
     href: "https://music.apple.com/in/playlist/bruno-mars-the-romantic-tour-set-list/pl.06e90f4d367948eb884a988508038e1e",
   },
   {
-    emoji: "🍛",
-    badge: "NYC Restaurant Week",
-    title: "Eating out in the city?",
+    emoji: "🍜",
+    badge: "Next on the list",
+    title: "Where I'm eating next",
     blurb:
-      "My pick this Restaurant Week: Malvan, for its coastal Maharashtrian cooking.",
+      "Tonkotsu ramen ordered on a paper slip, eaten in a solo booth. Been on my list too long — going soon.",
     linkLabel: "See the menu",
-    href: "https://malvannyc.com",
+    href: "https://www.ichiranusa.com",
   },
 ];
 
