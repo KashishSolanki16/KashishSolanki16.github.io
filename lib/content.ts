@@ -76,10 +76,10 @@ export const profile = {
   name: "Kashish Solanki",
   firstName: "Kashish",
   // Short positioning line for the hero
-  tagline: "Strategy, product & growth operator",
+  tagline: "Product marketing, strategy & ops operator",
   // Longer hero sentence
   headline:
-    "I help turn market insight into business decisions and scale partnerships that grow them.",
+    "I turn market insight into positioning, go-to-market plans, and the operating rhythm that gets them shipped.",
   location: "New York, NY",
   email: "kashish.solanki06@gmail.com", // editable
   linkedin: "https://linkedin.com/in/kashishsolanki16",
@@ -108,11 +108,14 @@ export const aboutParagraphs: AboutSegment[][] = [
     "My experience spans consumer tech, e-commerce, and B2B. Across all of it, I've been energized by one thing: scaling products I genuinely believe in.",
   ],
   [
-    "My most recent stint was at Apple, where I had a front-row seat to building for India, a high-growth emerging market. It's also where a colleague I deeply admire taught me what it means to build ",
-    { text: "Apple Music India", style: "highlight" },
-    ", not Apple Music ",
-    { text: "in", style: "highlight" },
-    " India.",
+    "My most recent stint was at Apple, where I had a front-row seat to positioning a global product for India, a high-growth emerging market. It's also where a colleague I deeply admire taught me what it means to build",
+    {
+      line: [
+        "Apple Music India, not Apple Music ",
+        { text: "in", style: "highlight" },
+        " India.",
+      ],
+    },
   ],
   [
     "Now I'm after a team where strategy and execution live close together, where I can continue to help build something people genuinely love.",
@@ -131,19 +134,20 @@ export const experiences: Experience[] = [
     period: "Sep 2023 – Apr 2026",
     logo: "/logos/apple.svg",
     blurb:
-      "Shaped Apple Music's India strategy across business, product, and marketing, driving end-to-end music-label relationships, cross-functional collaboration, and localization for the service.",
+      "Owned how Apple Music showed up in India: the positioning, the label partnerships behind the catalog, and the localization work that made a global service feel local.",
     skills: [
+      "Product Marketing",
       "Product Strategy",
-      "Analytics",
+      "Go-to-Market",
       "Localization",
       "Partner Management",
     ],
     highlights: [
-      "Shaped Apple Music India service strategy across business, product, and marketing.",
+      "Set the India positioning for Apple Music and carried it through business, product, and marketing decisions.",
       "Owned end-to-end strategic partnerships with 10+ music labels, reaching full catalog coverage with zero holdouts.",
-      "Partnered with Shazam & Beats on artist-first local initiatives driving awareness and acquisition.",
-      "Built the case with engineering for search and lyrics improvements using market insight and dogfooding.",
-      "Presented executive-ready keynotes to cross-functional leaders and mentored graduate interns.",
+      "Built artist-first launch moments with Shazam and Beats, tying local culture to awareness and acquisition.",
+      "Turned market insight and dogfooding into a prioritized case for search and lyrics improvements, and drove it through engineering.",
+      "Wrote and delivered the executive narrative for cross-functional leaders; mentored graduate interns.",
     ],
     metrics: [],
     articles: [
@@ -168,18 +172,18 @@ export const experiences: Experience[] = [
     logo: "/logos/opensecret.png",
     website: "https://opensecret.in",
     blurb:
-      "Ran full-cycle partner development from the CEO's office: sourcing, qualifying, and onboarding brand partners while building the GTM to scale them.",
+      "Ran partner development out of the CEO's office: sourcing and onboarding brand partners, then building the go-to-market that got their products moving.",
     skills: [
-      "Cross-Functional Collaboration",
       "Go-to-Market",
+      "Category Strategy",
       "Business Development",
-      "Project Management",
+      "Cross-Functional Execution",
     ],
     highlights: [
       "Owned the full partner pipeline: sourcing, qualifying, and onboarding brand partners.",
-      "Improved retention by analyzing sales velocity and filling catalog gaps from user search patterns.",
-      "Built multi-channel GTM for 200+ SKUs across the partner portfolio.",
-      "Partnered with an SEO agency on keyword strategy and site audits to grow organic traffic.",
+      "Read sales velocity and on-site search demand to close catalog gaps, lifting retention.",
+      "Built and ran the multi-channel go-to-market for 200+ SKUs across the partner portfolio.",
+      "Directed an SEO agency on keyword strategy and site audits to grow organic acquisition.",
     ],
     metrics: [],
     articles: [
@@ -203,16 +207,16 @@ export const experiences: Experience[] = [
     period: "May 2020 – Apr 2021",
     logo: "/logos/sicon-mark.png", // cropped from the full sicon.png letterhead to just the wordmark
     blurb:
-      "Built the pipeline for pressure-sensitive labels, scoped the mono-carton expansion, and modernized the digital front door, serving partners of every size across industries and geographies.",
+      "Built the pipeline for pressure-sensitive labels, sized and scoped the mono-carton expansion, and rebuilt the digital front door, selling to partners of every size across industries and geographies.",
     skills: [
-      "Market Analysis",
-      "Sales Pipeline",
+      "Market Sizing",
       "Category Expansion",
+      "Pipeline & Demand Gen",
       "Web & UX",
     ],
     highlights: [
-      "Identified a new manufacturing line opportunity through market analysis, improving capacity utilization and unlocking cross-sell.",
-      "Led UX design and full-cycle development of the company website to lift inbound leads.",
+      "Sized and scoped a new manufacturing line from market analysis, improving capacity utilization and opening cross-sell.",
+      "Led the positioning, UX, and full-cycle build of the company website to lift inbound leads.",
     ],
     metrics: [],
     articles: [
@@ -331,13 +335,14 @@ export const involvement: Involvement[] = [
 /*  Skills (also used for the marquee strip in the Bold variant)               */
 /* -------------------------------------------------------------------------- */
 export const skills: string[] = [
+  "Product Marketing",
+  "Positioning & Messaging",
   "Go-to-Market Strategy",
-  "Business Development",
-  "Partner Management",
-  "Product Analysis",
   "Market & Competitive Analysis",
+  "Business Operations",
+  "Partner Management",
   "KPI Forecasting & Reporting",
-  "Data Visualization",
+  "Business Development",
   "SQL",
   "Tableau",
   "Keynote",
@@ -380,7 +385,7 @@ export const hobbies: Hobby[] = [
     emoji: "🪔",
     title: "Culture",
     blurb:
-      "Staying rooted in Indian culture and exploring the ones beyond it — usually through the food first!",
+      "Staying rooted in Indian culture and exploring the ones beyond it, usually through the food first!",
     image: "/hobbies/culture.jpg",
   },
 ];
@@ -414,7 +419,7 @@ export const recommendations: Recommendation[] = [
     emoji: "🎧",
     title: "What I'm currently listening to",
     blurb:
-      "On repeat right now — brushing up on the set list before I catch Bruno Mars live soon.",
+      "On repeat right now. Brushing up on the set list before I catch Bruno Mars live soon.",
     linkLabel: "Press play",
     href: "https://music.apple.com/in/playlist/bruno-mars-the-romantic-tour-set-list/pl.06e90f4d367948eb884a988508038e1e",
   },
@@ -423,7 +428,7 @@ export const recommendations: Recommendation[] = [
     badge: "Next on the list",
     title: "Where I'm eating next",
     blurb:
-      "Tonkotsu ramen ordered on a paper slip, eaten in a solo booth. Been on my list too long — going soon.",
+      "Tonkotsu ramen ordered on a paper slip, eaten in a solo booth. Been on my list too long, going soon.",
     linkLabel: "See the menu",
     href: "https://www.ichiranusa.com",
   },
