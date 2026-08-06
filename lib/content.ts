@@ -111,7 +111,8 @@ export const aboutParagraphs: AboutSegment[][] = [
     "My most recent stint was at Apple, where I had a front-row seat to positioning a global product for India, a high-growth emerging market. It's also where a colleague I deeply admire taught me what it means to build",
     {
       line: [
-        "Apple Music India, not Apple Music ",
+        { text: "Apple Music India", style: "highlight" },
+        ", not Apple Music ",
         { text: "in", style: "highlight" },
         " India.",
       ],
@@ -128,7 +129,7 @@ export const aboutParagraphs: AboutSegment[][] = [
 export const experiences: Experience[] = [
   {
     company: "Apple",
-    role: "Alliance & Partnerships Associate",
+    role: "Associate",
     context: "Apple Media Services India",
     location: "Mumbai, IN",
     period: "Sep 2023 – Apr 2026",

@@ -145,20 +145,19 @@ export default function Home() {
                   {para.map((seg, j) => {
                     if (typeof seg === "string") return <span key={j}>{seg}</span>;
 
-                    // A `line` group gets its own line, styled as a quotation.
+                    // A `line` group starts on its own line, but otherwise
+                    // inherits the paragraph's styling so inline highlights
+                    // inside it look identical to the ones around them.
                     if ("line" in seg) {
                       return (
-                        <span
-                          key={j}
-                          className="mt-3 block font-medium italic text-warm-ink/90"
-                        >
+                        <span key={j} className="block">
                           {seg.line.map((s, k) =>
                             typeof s === "string" ? (
                               <span key={k}>{s}</span>
                             ) : (
                               <em
                                 key={k}
-                                className="font-semibold not-italic text-warm-clay"
+                                className="-ml-px font-semibold italic text-warm-clay"
                               >
                                 {s.text}
                               </em>
