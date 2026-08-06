@@ -60,7 +60,7 @@ export default function Home() {
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-warm-moss opacity-75" />
                 <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-warm-moss" />
               </span>
-              Open to Product Marketing · Strategy &amp; Ops roles
+              Open to Product Marketing · Strategy &amp; Growth roles
             </motion.p>
 
             <motion.h1
@@ -536,9 +536,9 @@ export default function Home() {
                 Let&apos;s have a chat.
               </h2>
               <p className="mx-auto mt-4 max-w-xl text-warm-ink/70">
-                Open to product marketing, strategy &amp; ops roles in tech and
-                consumer products. Based in {profile.location}. Always up for a
-                coffee or a chat.
+                Open to product marketing, strategy &amp; growth roles in tech
+                and consumer products. Based in {profile.location}. Always up
+                for a coffee or a chat.
               </p>
               <div className="mt-8 flex flex-wrap justify-center gap-3">
                 <a

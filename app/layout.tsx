@@ -58,9 +58,9 @@ const karla = Karla({
 });
 
 export const metadata: Metadata = {
-  title: "Kashish Solanki · Product Marketing, Strategy & Ops",
+  title: "Kashish Solanki · Product Marketing, Strategy & Growth",
   description:
-    "Portfolio of Kashish Solanki. Product marketing, strategy, and operations across consumer tech, e-commerce, and B2B: positioning, go-to-market, and the execution behind it.",
+    "Portfolio of Kashish Solanki. Product marketing, strategy, and growth across consumer tech, e-commerce, and B2B: positioning, go-to-market, and the execution behind it.",
 };
 
 export default function RootLayout({

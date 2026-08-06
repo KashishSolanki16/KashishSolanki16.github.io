@@ -76,7 +76,7 @@ export const profile = {
   name: "Kashish Solanki",
   firstName: "Kashish",
   // Short positioning line for the hero
-  tagline: "Product marketing, strategy & ops operator",
+  tagline: "Product marketing, strategy & growth operator",
   // Longer hero sentence
   headline:
     "I turn market insight into positioning, go-to-market plans, and the operating rhythm that gets them shipped.",
