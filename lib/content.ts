@@ -420,7 +420,7 @@ export const recommendations: Recommendation[] = [
     emoji: "🎧",
     title: "What I'm currently listening to",
     blurb:
-      "On repeat right now. Brushing up on the set list before I catch Bruno Mars live soon.",
+      "Still on repeat after catching Bruno Mars live on The Romantic Tour — an incredible set.",
     linkLabel: "Press play",
     href: "https://music.apple.com/in/playlist/bruno-mars-the-romantic-tour-set-list/pl.06e90f4d367948eb884a988508038e1e",
   },
